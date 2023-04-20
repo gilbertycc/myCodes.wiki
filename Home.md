@@ -1,12 +1,13 @@
 
 ### Overview of the Repo
+
 This Github repository contains a personal code demo created for proof-of-concept purposes. It is intended for personal use and reference only. Please note that any use of this code for commercial purposes is strictly prohibited.
 
 The directory structure of the repo includes three main folders:
 
-"Data_Analysis" which contains POC scripts related to ML and data analysis
-"Dice_App" which includes a small Python GUI Dice app
-"Light_App" which contains some personal use small apps. 
+"Data_Analysis" contains POC scripts related to ML and data analysis (Parameters are for testing purpose only, not for production.)
+"Dice_App" includes a small Python GUI Dice app
+"Light_App" contains some personal use small apps. 
 
 
 
