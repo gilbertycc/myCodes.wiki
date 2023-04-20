@@ -1,5 +1,5 @@
 
-### # Overview of the Repo
+### Overview of the Repo
 This Github repository contains a personal code demo created for proof-of-concept purposes. It is intended for personal use and reference only. Please note that any use of this code for commercial purposes is strictly prohibited.
 
 The directory structure of the repo includes three main folders:
