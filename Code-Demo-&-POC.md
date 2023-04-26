@@ -12,11 +12,8 @@ The directory structure of the repo includes three main folders:
 
 #### Sample of the screenshot
 
-![image](https://user-images.githubusercontent.com/130821544/234142878-ceccafd9-0999-40e9-b555-088c9a58fa23.png)
-![Untitled](https://user-images.githubusercontent.com/130821544/234142195-7019632f-e233-4ec4-a898-83ab501317ca.png)
-
-
-
+Demo Analysis Report Generate by the "Market_Analysis_App"
+[https://gilbertycc.github.io/myCodes/](https://gilbertycc.github.io/myCodes/)
 
 ***
 
