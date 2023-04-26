@@ -15,6 +15,36 @@ The directory structure of the repo includes three main folders:
 ### Demo Analysis Report Generate by the "Market_Analysis_App"
 [https://gilbertycc.github.io/myCodes/](https://gilbertycc.github.io/myCodes/)
 
+This is a Python application that analyzes stocks from the S&P500 stock list and generates an analysis report in HTML format.
+
+### Required Libraries
+The following libraries are required to run the application:
+
+* datetime
+* timedelta
+* yfinance
+* pandas
+* numpy
+* matplotlib.pyplot
+* io.StringIO
+* io.BytesIO
+* base64.b64encode
+* IPython.core.display.HTML
+
+### Usage
+1. Clone the repository to your local machine.
+2. Open the command line or terminal and navigate to the project directory.
+3. Run the main.py script using the command python main.py.
+4. Follow the instructions provided by the application to analyze the S&P500 stocks and generate an analysis report.
+
+### Functionality of the App
+#### The Market Analysis App has the following functionality:
+
+Scans the S&P500 stock list with a specified model and shortlists the stocks at end of day (EOD).
+Generates an analysis report in HTML format that provides detailed information on the shortlisted stocks.
+The analysis report includes the following information for each stock:
+
+
 ***
 
 ### Disclaimer 
