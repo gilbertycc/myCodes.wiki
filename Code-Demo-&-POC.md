@@ -45,6 +45,12 @@ Scans the S&P500 stock list with a specified model and shortlists the stocks at 
 Generates an analysis report in HTML format that provides detailed information on the shortlisted stocks.
 The analysis report includes the following information for each stock:
 
+### Schedule Job by YAML 
+1. In the Github page for the Market_Analysis_App repository.
+1. Locate the YAML file named "Generate Stock Report and Deploy" in the repository. This YAML file is responsible for generating the analyst report and deploying it.
+1. The YAML file where the schedule is defined. This will be in the format "schedule: cron [timing]"
+1. The scheduled YAML pipeline will automatically trigger the Market_Analysis_App to generate an analyst report from Monday to Friday daily, according to the specified timing. The generated report will be automatically deployed to Demo Report Link: https://gilbertycc.github.io/myCodes/
+
 
 ***
 
