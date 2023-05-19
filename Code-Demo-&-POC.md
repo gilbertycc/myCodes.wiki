@@ -31,6 +31,9 @@ The following libraries are required to run the application:
 * io.BytesIO
 * base64.b64encode
 * IPython.core.display.HTML (ipython==7.16.1)
+* torch
+* torchsummary
+
 
 ### Usage
 1. Clone the repository to your local machine.
