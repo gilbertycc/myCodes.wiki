@@ -33,6 +33,7 @@ The following libraries are required to run the application:
 * IPython.core.display.HTML (ipython==7.16.1)
 * torch
 * torchsummary
+* scikit-learn
 
 
 ### Usage
