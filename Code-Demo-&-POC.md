@@ -15,6 +15,7 @@ The directory structure of the repo includes three main folders:
 
 ### Demo Analysis Report Generate by the "Market_Analysis_App"
 [https://gilbertycc.github.io/myCodes/](https://gilbertycc.github.io/myCodes/)
+[https://gilbertycc.github.io/myCodes/snp500_top100_treemap.png](https://gilbertycc.github.io/myCodes/snp500_top100_treemap.png)
 
 This is a Python application that analyzes stocks from the S&P500 stock list and generates an analysis report in HTML format.
 
